@@ -1,42 +1,27 @@
-![Hi, I’m Echo Xu — Global Technical Talent Acquisition Partner](assets/echo-header.svg)
+![Echo Xu | Global Technical Talent Acquisition Partner](./echo-aurora.png)
 
-I'm a Global Technical Talent Acquisition Partner, specializing in building and scaling research and engineering teams from scratch. My work spans full-cycle hiring, strategic talent mapping, direct sourcing, employer branding, and candidate experience.
+**Global Technical Talent Acquisition Partner at NVIDIA · AI-powered Recruiting Tools Builder**
 
-**What I do:**  Talent Sourcing · Networking · Building Relationships · Enhancing Career Opportunities
+I recruit engineers and researchers with a focus on GPU performance, compilers and AI infrastructure. I also design AI workflows for technical recruiting.
 
-<a href="mailto:echox@nvidia.com"><img src="assets/button-email.svg" alt="Email Echo" width="110" height="30" /></a> &nbsp; <a href="https://www.linkedin.com/in/echoxu101"><img src="assets/button-linkedin.svg" alt="LinkedIn" width="110" height="30" /></a>
+**[Roles in China](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/echoxu101/) &nbsp; · &nbsp; [Email](mailto:echox@nvidia.com)
 
+## Selected projects
 
----
+### Technical Recruiting Partner
 
-## ![NVIDIA China · Engineering & Technical Opportunities](assets/career-heading.svg)
+I built this tool to turn a hiring brief into a candidate profile and a sourcing plan. It suggests related roles and teams, so recruiters can look beyond an exact title match.
 
-[![Find your NVIDIA role by skill set](assets/button-find-role.svg)](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo)
-
-11 roles · 6 technical areas · Shanghai / Shenzhen / Beijing
-
-GPU / AI Performance / Profiling · Compiler / LLVM · AI Infrastructure / CI/CD · CPU / System Software · Autonomous Vehicles · Financial Services Solutions Architecture
-
-[Explore roles by skill set](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo) · [Browse by location](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo/blob/main/docs/locations.md) · [Contact Echo](mailto:echox@nvidia.com)
-
----
-
-## ![Projects](assets/projects-heading.svg)
+> **Example:** A search for “compiler engineer” could miss a performance engineer who works on LLVM code generation.
 
 ### [Recruiter Outreach Generator](https://echoxu101.github.io/recruiter-outreach-generator/)
-A tool I built to help recruiters write personalized, human-sounding outreach messages in seconds — no more copy-paste templates.
 
-**Features:**
-- 🔗 Analyze any GitHub profile, personal website, or open source page
-- 📄 Upload a candidate's resume (PDF) for instant personalization
-- 🎯 Choose tone (Professional, Friendly, Casual, Enthusiastic)
-- 💬 Supports Email, LinkedIn, WhatsApp, and WeChat
-- 🌍 Generate messages in English, 中文, 日本語, Español, Français, and Deutsch
+This tool helps recruiters write a first message grounded in someone’s work. It draws on a portfolio, GitHub profile or résumé to draft outreach in six languages, with a choice of tone and channel.
 
----
+[View the code](https://github.com/Echoxu101/recruiter-outreach-generator) &nbsp; · &nbsp; [All repositories](https://github.com/Echoxu101?tab=repositories)
 
-## ![Open Source Activity](assets/activity-heading.svg)
+### NVIDIA China Engineering Careers
 
-[View my contributions and activity on GitHub →](https://github.com/Echoxu101?tab=overview)
+My Chinese-language guide covers roles in Shanghai, Shenzhen and Beijing. If you’re exploring a move, tell me about a project you’re proud of, what you owned and what you’d like to work on next.
 
-[![Explore my repositories](assets/button-repositories.svg)](https://github.com/Echoxu101?tab=repositories)
+**[Browse by technical area](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo)** · [Browse by city](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo/blob/main/docs/locations.md) · [NVIDIA Careers](https://www.nvidia.com/en-us/about-nvidia/careers/)
