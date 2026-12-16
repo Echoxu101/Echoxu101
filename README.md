@@ -1,6 +1,6 @@
 ![Echo Xu | Global Technical Talent Acquisition Partner](./echo-aurora.png)
 
-**Global Technical Talent Acquisition Partner at NVIDIA · AI-powered Recruiting Tools Builder**
+**Global Technical Talent Acquisition Partner at NVIDIA 
 
 I recruit engineers and researchers with a focus on GPU performance, compilers and AI infrastructure. I also design AI workflows for technical recruiting.
 
