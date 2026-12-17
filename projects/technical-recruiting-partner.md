@@ -12,11 +12,9 @@ I built Technical Recruiting Partner to help recruiters translate a hiring brief
 
 ## AI Recruiting Workflow
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/501bf6d36a0e1ae592559e1aa9e37082ebc31686/assets/workflow-system-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/501bf6d36a0e1ae592559e1aa9e37082ebc31686/assets/workflow-system-light.png">
-  <img src="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/501bf6d36a0e1ae592559e1aa9e37082ebc31686/assets/workflow-system-light.png" alt="Recruiting workflow with two lanes. Calibrate a role, map talent with public lab pages, papers, and GitHub, and verify the evidence. The recruiter can refine the search or select candidates. Then prepare outreach for human review, track progress, and sync authorized records to the same tracker." width="1120">
-</picture>
+![Circuit Orbit diagram of the AI recruiting workflow. Six stages surround a human review checkpoint, from hiring brief and evidence-backed leads to outreach drafts, a shared tracker, and daily record updates.](https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/17d6f2ff8cf25b0087f4cd0858db49c6aa2ca0e1/assets/technical-recruiting-partner.svg)
+
+[Motion version](https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/17d6f2ff8cf25b0087f4cd0858db49c6aa2ca0e1/assets/technical-recruiting-partner-motion.svg) · [High-resolution PNG](https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/17d6f2ff8cf25b0087f4cd0858db49c6aa2ca0e1/assets/technical-recruiting-partner.png)
 
 ### What each stage produces
 
