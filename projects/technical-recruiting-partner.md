@@ -13,49 +13,21 @@ I built Technical Recruiting Partner to help recruiters translate a hiring brief
 ## AI Recruiting Workflow
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/e574609d5d92e61bea3bdf8db82062c5e98218bb/assets/workflow-editorial-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/e574609d5d92e61bea3bdf8db82062c5e98218bb/assets/workflow-editorial-light.png">
-  <img src="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/e574609d5d92e61bea3bdf8db82062c5e98218bb/assets/workflow-editorial-light.png" alt="Six recruiting stages arranged in two phases. First calibrate the role, map talent pools, and verify evidence, with feedback to the role and map. After recruiter selection, draft outreach, track progress, and sync records back to the same tracker." width="820">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/501bf6d36a0e1ae592559e1aa9e37082ebc31686/assets/workflow-system-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/501bf6d36a0e1ae592559e1aa9e37082ebc31686/assets/workflow-system-light.png">
+  <img src="https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/501bf6d36a0e1ae592559e1aa9e37082ebc31686/assets/workflow-system-light.png" alt="Recruiting workflow with two lanes. Calibrate a role, map talent with public lab pages, papers, and GitHub, and verify the evidence. The recruiter can refine the search or select candidates. Then prepare outreach for human review, track progress, and sync authorized records to the same tracker." width="1120">
 </picture>
 
-The recruiter confirms the brief and mapping direction, selects candidates after reviewing the evidence, and reviews outreach drafts before sending.
+### What each stage produces
 
-<details>
-<summary>View the six-stage Mermaid workflow and outputs</summary>
+1. **Role calibration.** An agreed target profile with must-haves, preferences, and trade-offs.
+2. **Talent mapping.** Target and adjacent teams, roles, labs, and open-source communities to explore.
+3. **Evidence review.** A prioritized shortlist with linked public work, reasons for fit, and gaps to verify.
+4. **Outreach preparation.** Individual Outlook drafts based on verified evidence for recruiter-selected candidates. The recruiter reviews and sends.
+5. **Cumulative tracking.** One Excel tracker for draft, outreach, reply, and follow-up status across roles.
+6. **Daily record sync.** Authorized reconciliation of recruiting activity into the same tracker.
 
-```mermaid
-flowchart TD
-    input(["Job description, hiring requirements, or Boolean query"])
-    brief["01 · Talent Search Brief"]
-    strategy["02 · Sourcing Strategy"]
-    leads["03 · Verified Leads"]
-    outreach["04 · Personalized Outreach"]
-    tracking["05 · Cumulative Tracking"]
-    sync["06 · Daily Record Sync"]
-
-    input --> brief
-    brief -->|Confirm requirements| strategy
-    strategy -->|Confirm the mapping direction| leads
-    leads -.->|Refine the map with evidence| strategy
-    strategy -.->|Revisit the role if needed| brief
-    leads -->|Recruiter selects candidates| outreach
-    outreach -->|Log the draft| tracking
-    outreach -.->|Human review| send["Recruiter sends"]
-    send -->|Log confirmed outreach| tracking
-    tracking -->|Authorized daily sync| sync
-    sync -.->|Refresh the same tracker| tracking
-```
-
-| Stage | What the recruiter gets |
-| --- | --- |
-| **01 · Talent Search Brief** | A target profile with technical must-haves, preferences, and trade-offs to confirm. |
-| **02 · Sourcing Strategy** | A talent map covering target and adjacent roles, teams, companies, labs, and open-source communities. |
-| **03 · Verified Leads** | A prioritized shortlist with public evidence, reasons for fit, and gaps to verify. |
-| **04 · Personalized Outreach** | Individual Outlook drafts grounded in each selected candidate’s verified work. |
-| **05 · Cumulative Tracking** | One Excel tracker across roles, with draft, outreach, reply, and follow-up status. |
-| **06 · Daily Record Sync** | Authorized reconciliation of email activity and recruiting status back into the same tracker. |
-
-</details>
+[View the Mermaid source](https://github.com/Echoxu101/technical-recruiting-partner/blob/501bf6d36a0e1ae592559e1aa9e37082ebc31686/docs/workflow.mmd?plain=1)
 
 ## Example
 
