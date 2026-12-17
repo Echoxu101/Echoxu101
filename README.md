@@ -2,7 +2,7 @@
 
 **Global Technical Talent Acquisition Partner at NVIDIA**
 
-I recruit engineers and researchers across `GPU performance`, `compilers` and `AI infrastructure`. I also design AI workflows for technical recruiting.
+I recruit engineers and researchers across `GPU performance`, `LLM Training & Inference` and `AI infrastructure`. I also design AI workflows for technical recruiting.
 
 [LinkedIn](https://www.linkedin.com/in/echoxu101/) · [Email](mailto:echox@nvidia.com)
 
