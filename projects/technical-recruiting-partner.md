@@ -14,7 +14,6 @@ I built Technical Recruiting Partner to help recruiters translate a hiring brief
 
 ![Circuit Orbit diagram of the AI recruiting workflow. Six stages surround a human review checkpoint, from hiring brief and evidence-backed leads to outreach drafts, a shared tracker, and daily record updates.](https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/17d6f2ff8cf25b0087f4cd0858db49c6aa2ca0e1/assets/technical-recruiting-partner.png)
 
-[Motion version](https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/17d6f2ff8cf25b0087f4cd0858db49c6aa2ca0e1/assets/technical-recruiting-partner-motion.svg) · [Static SVG](https://raw.githubusercontent.com/Echoxu101/technical-recruiting-partner/17d6f2ff8cf25b0087f4cd0858db49c6aa2ca0e1/assets/technical-recruiting-partner.svg)
 
 ### What each stage produces
 
