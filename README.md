@@ -1,4 +1,4 @@
-![Echo Xu](./echo-aurora.png)
+![Echo Xu](./echo-aurora-no-mark.png)
 
 **Global Technical Talent Acquisition Partner at NVIDIA**
 
