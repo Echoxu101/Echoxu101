@@ -12,6 +12,8 @@ I recruit engineers and researchers across `GPU performance`, `compilers` and `A
 
 I built this tool to turn hiring briefs into candidate profiles and sourcing plans. It suggests adjacent roles and teams, such as performance engineers who work on LLVM code generation.
 
+[**View the AI workflow →**](./projects/technical-recruiting-partner.md)
+
 ### Recruiter Outreach Generator
 
 Draft personalized outreach from a portfolio, GitHub profile or résumé, with six languages and options for tone and channel.
