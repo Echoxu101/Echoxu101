@@ -10,7 +10,11 @@ I recruit engineers and researchers across `GPU performance`, `LLM Training & In
 
 ### Technical Recruiting Partner
 
-I built this tool to turn hiring briefs into candidate profiles and sourcing plans. It suggests adjacent roles and teams, such as performance engineers who work on LLVM code generation.
+An AI workflow I built to help technical recruiters decide where to search and why a candidate fits.
+
+- **Role calibration and talent mapping.** Separate must-haves from preferences, explore adjacent teams and titles, and refine the map as evidence comes in.
+- **Public-source discovery.** Find relevant work through lab pages, research papers, and public GitHub repositories and contributions.
+- **Evidence-based verification.** Link each match to attributable work and flag evidence gaps for recruiter review.
 
 [**View the AI workflow →**](./projects/technical-recruiting-partner.md)
 
