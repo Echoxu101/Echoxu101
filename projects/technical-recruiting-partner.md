@@ -6,15 +6,7 @@ I built Technical Recruiting Partner to make technical sourcing more systematic.
 
 Start with a job description or hiring brief. Capture the role, seniority, location, must-have skills, and the types of experience that could transfer into the role.
 
-```mermaid
-flowchart TD
-    A["Calibrate the hiring brief"] --> B["Map the talent pool"]
-    B --> C["Review evidence-backed leads"]
-    C --> D{"Recruiter approves the shortlist?"}
-    D -->|Refine the search| B
-    D -->|Approve| E["Draft personalized outreach"]
-    E --> F["Update the recruiting tracker"]
-```
+![Five stages of the recruiting workflow: role calibration, sourcing strategy, lead review, outreach drafts, and tracking. At lead review, the recruiter can refine the search or approve the shortlist for outreach.](../assets/technical-recruiting-workflow.png)
 
 The recruiter reviews each stage, confirms the direction, and can revise the search before moving forward.
 
