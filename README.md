@@ -4,6 +4,8 @@
 
 I recruit engineers and researchers across `GPU performance`, `LLM Training & Inference` and `AI infrastructure`. I also design AI workflows for technical recruiting.
 
+**[Explore NVIDIA China engineering roles →](https://github.com/Echoxu101/NVIDIA-China---Jobs---Echo)** · **[View the AI recruiting workflow →](./projects/technical-recruiting-partner.md)**
+
 [LinkedIn](https://www.linkedin.com/in/echoxu101/) · [Email](mailto:echox@nvidia.com)
 
 ## Selected work
@@ -15,6 +17,8 @@ An AI workflow I built to help technical recruiters decide where to search and w
 - **Role calibration and talent mapping.** Separate must-haves from preferences, explore adjacent teams and titles, and refine the map as evidence comes in.
 - **Public-source discovery.** Find relevant work through lab pages, research papers, and public GitHub repositories and contributions.
 - **Evidence-based verification.** Link each match to attributable work and flag evidence gaps for recruiter review.
+
+**Illustrative LLVM backend search.** The workflow maps compiler and performance teams, then uses public code-generation contributions to explain why a candidate may fit.
 
 [**View the AI workflow →**](./projects/technical-recruiting-partner.md)
 
